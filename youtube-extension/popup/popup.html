@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdLens 설정</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><span>A</span><div><strong>AdLens</strong><small>YouTube 보호 설정</small></div></header>
+  <main>
+    <label class="master"><span><strong>광고 감지</strong><small>YouTube 화면에서 실시간 작동</small></span><input id="enabled" type="checkbox"></label>
+    <div class="options">
+      <label><span>시각 경고</span><input id="visual" type="checkbox"></label>
+      <label><span>경고음</span><input id="sound" type="checkbox"></label>
+      <label><span>쉬운 설명 자동 표시</span><input id="decisionAssist" type="checkbox"></label>
+      <label><span>외부 이동 확인</span><input id="navigationGuard" type="checkbox"></label>
+    </div>
+    <section>
+      <span class="dot"></span>
+      <p><strong id="statusTitle">YouTube에서 대기 중</strong><small id="statusDetail">광고가 감지되면 페이지 위에 표시됩니다.</small></p>
+    </section>
+  </main>
+  <footer>화면 내용은 저장하거나 전송하지 않습니다.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

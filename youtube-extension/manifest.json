@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "AdLens for YouTube",
+  "version": "0.2.0",
+  "description": "YouTube 광고의 목적과 다음 행동을 쉬운 말로 설명하고 선택을 돕습니다.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "action": {
+    "default_title": "AdLens 설정",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content/adlens.js"],
+      "css": ["content/adlens.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
